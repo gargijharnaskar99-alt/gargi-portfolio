@@ -1,0 +1,1539 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gargi Harnaskar | AI & Product Designer Portfolio</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#f5f3ff',
+                            100: '#ede9fe',
+                            500: '#6366f1',
+                            600: '#4f46e5',
+                            700: '#4338ca',
+                            900: '#312e81',
+                            accent: '#10b981' /* Clean Emerald for AI indicators */
+                        },
+                        lightBg: '#FFFFFF',
+                        lightCard: '#F9FAFB',
+                        borderGray: '#E5E7EB'
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        body {
+            background-color: #FFFFFF;
+            color: #1F2937;
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+        }
+        
+        /* Modern light-mode custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #F9FAFB;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #D1D5DB;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #9CA3AF;
+        }
+
+        /* Clean minimalist border-hover cards */
+        .premium-card {
+            background: #FFFFFF;
+            border: 1px solid #E5E7EB;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .premium-card:hover {
+            border-color: #6366f1;
+            box-shadow: 0 10px 25px -5px rgba(99, 102, 241, 0.08);
+            transform: translateY(-2px);
+        }
+        
+        /* Subtle architectural graph paper pattern for minimal aesthetic */
+        .minimal-grid-bg {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.02) 1px, transparent 1px),
+                              linear-gradient(90deg, rgba(0, 0, 0, 0.02) 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+    </style>
+</head>
+<body class="minimal-grid-bg">
+
+    <!-- Sticky Glassmorphic Navigation -->
+    <nav class="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 sm:h-20">
+                <div class="flex items-center gap-3">
+                    <div class="relative flex items-center justify-center w-10 h-10 rounded-xl bg-indigo-600 text-white font-bold text-lg shadow-md shadow-indigo-600/10">
+                        G
+                        <span class="absolute -bottom-0.5 -right-0.5 w-2.5 h-2.5 rounded-full bg-brand-accent ring-2 ring-white"></span>
+                    </div>
+                    <div>
+                        <span class="font-heading font-bold text-gray-900 text-base tracking-wide block">Gargi Harnaskar</span>
+                        <span class="text-xs text-gray-500 block -mt-1 font-medium">AI & Product Design student</span>
+                    </div>
+                </div>
+                
+                <!-- Desktop Nav Links -->
+                <div class="hidden md:flex items-center gap-8">
+                    <a href="#about" class="text-sm font-medium text-gray-600 hover:text-indigo-600 transition-colors">About</a>
+                    <a href="#projects" class="text-sm font-medium text-gray-600 hover:text-indigo-600 transition-colors">Projects</a>
+                    <a href="#skills" class="text-sm font-medium text-gray-600 hover:text-indigo-600 transition-colors">Skills</a>
+                    <a href="#process" class="text-sm font-medium text-gray-600 hover:text-indigo-600 transition-colors">Process</a>
+                    <a href="#playground" class="text-sm font-medium text-gray-600 hover:text-indigo-600 transition-colors">Playground</a>
+                    <a href="#why-me" class="text-sm font-medium text-gray-600 hover:text-indigo-600 transition-colors">Why Me</a>
+                </div>
+
+                <!-- Action CTA -->
+                <div class="hidden sm:flex items-center gap-4">
+                    <a href="#contact" class="px-4 py-2 rounded-lg bg-gray-50 border border-gray-200 hover:bg-gray-100 text-gray-700 text-sm font-medium transition-all">
+                        Hire Me
+                    </a>
+                    <a href="#contact" class="px-4 py-2 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-medium shadow-sm transition-all flex items-center gap-2">
+                        <span>Get in Touch</span> <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="flex md:hidden">
+                    <button id="mobile-menu-btn" class="text-gray-600 hover:text-indigo-600 p-2" aria-label="Toggle menu">
+                        <i class="fa-solid fa-bars-staggered text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-gray-100 px-4 pt-2 pb-6 space-y-3">
+            <a href="#about" class="block py-2.5 px-4 rounded-lg hover:bg-gray-50 text-gray-700 font-medium">About</a>
+            <a href="#projects" class="block py-2.5 px-4 rounded-lg hover:bg-gray-50 text-gray-700 font-medium">Projects</a>
+            <a href="#skills" class="block py-2.5 px-4 rounded-lg hover:bg-gray-50 text-gray-700 font-medium">Skills</a>
+            <a href="#process" class="block py-2.5 px-4 rounded-lg hover:bg-gray-50 text-gray-700 font-medium">Process</a>
+            <a href="#playground" class="block py-2.5 px-4 rounded-lg hover:bg-gray-50 text-gray-700 font-medium">Playground</a>
+            <a href="#why-me" class="block py-2.5 px-4 rounded-lg hover:bg-gray-50 text-gray-700 font-medium">Why Me</a>
+            <div class="pt-4 border-t border-gray-100 flex flex-col gap-3 px-4">
+                <a href="#contact" class="text-center py-2.5 rounded-lg bg-gray-50 border border-gray-200 text-gray-700 font-medium">Contact</a>
+                <a href="#contact" class="text-center py-2.5 rounded-lg bg-indigo-600 text-white font-medium">Let's Connect</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative pt-12 pb-24 md:pt-20 md:pb-32 overflow-hidden bg-white">
+        <!-- Minimal Light Ambiance -->
+        <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-indigo-50 rounded-full blur-[120px] pointer-events-none opacity-60"></div>
+        <div class="absolute bottom-1/3 right-1/4 w-80 h-80 bg-emerald-50 rounded-full blur-[120px] pointer-events-none opacity-60"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Left: Hero Text Content -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-indigo-50 border border-indigo-100 text-xs text-indigo-700 font-semibold">
+                        <span class="flex h-2 w-2 rounded-full bg-brand-accent animate-pulse"></span>
+                        AI & DATA SCIENCE UNDERGRADUATE
+                    </div>
+                    
+                    <h1 class="text-4xl sm:text-5xl md:text-6xl font-heading font-extrabold tracking-tight text-gray-900 leading-[1.1]">
+                        Designing simple, <span class="text-indigo-600">user-centric</span> digital systems
+                    </h1>
+                    
+                    <p class="text-gray-600 text-base sm:text-lg md:text-xl max-w-2xl mx-auto lg:mx-0 leading-relaxed font-light">
+                        Hi, I'm <strong class="text-gray-900 font-semibold">Gargi Harnaskar</strong>. I bridge the complex world of Artificial Intelligence and user-focused Product Design. By structuring complex data models, I create clean, structured interfaces that are incredibly simple to understand.
+                    </p>
+
+                    <!-- CTAs -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                        <a href="#projects" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-medium shadow-md transition-all flex items-center justify-center gap-3">
+                            View Work <i class="fa-solid fa-arrow-down text-sm"></i>
+                        </a>
+                        <a href="#contact" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-gray-50 hover:bg-gray-100 text-gray-700 font-medium border border-gray-200 transition-all flex items-center justify-center gap-2">
+                            <span>Get in Touch</span> <i class="fa-solid fa-envelope text-gray-400"></i>
+                        </a>
+                    </div>
+
+                    <!-- Core Expertise Stack -->
+                    <div class="pt-8 border-t border-gray-100 space-y-3">
+                        <p class="text-xs font-semibold uppercase tracking-wider text-gray-400">Core Expertise</p>
+                        <div class="flex flex-wrap justify-center lg:justify-start gap-2">
+                            <span class="px-3 py-1.5 rounded-lg bg-gray-50 border border-gray-200 text-gray-700 text-xs font-medium">UI Design</span>
+                            <span class="px-3 py-1.5 rounded-lg bg-gray-50 border border-gray-200 text-gray-700 text-xs font-medium">UX Design</span>
+                            <span class="px-3 py-1.5 rounded-lg bg-gray-50 border border-gray-200 text-gray-700 text-xs font-medium">Wireframing</span>
+                            <span class="px-3 py-1.5 rounded-lg bg-gray-50 border border-gray-200 text-gray-700 text-xs font-medium">Prototyping</span>
+                            <span class="px-3 py-1.5 rounded-lg bg-gray-50 border border-gray-200 text-gray-700 text-xs font-medium">Design Systems</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Clean light visual preview card -->
+                <div class="lg:col-span-5 relative mt-8 lg:mt-0">
+                    <div class="relative mx-auto max-w-[320px] sm:max-w-[360px] lg:max-w-none">
+                        
+                        <!-- Beautiful Light Glass Showcase Card -->
+                        <div class="relative bg-white rounded-2xl border border-gray-200 overflow-hidden shadow-xl">
+                            <!-- Header visualizer -->
+                            <div class="h-11 bg-gray-50 border-b border-gray-200 px-4 flex items-center justify-between">
+                                <div class="flex items-center gap-1.5">
+                                    <span class="w-2.5 h-2.5 rounded-full bg-gray-300"></span>
+                                    <span class="w-2.5 h-2.5 rounded-full bg-gray-300"></span>
+                                    <span class="w-2.5 h-2.5 rounded-full bg-gray-300"></span>
+                                </div>
+                                <div class="px-3 py-0.5 rounded bg-white border border-gray-200 text-[10px] text-gray-400 font-mono tracking-wider">
+                                    gargi_design_system.fig
+                                </div>
+                                <i class="fa-solid fa-arrows-maximize text-[9px] text-gray-400"></i>
+                            </div>
+                            
+                            <!-- Inside Card Content -->
+                            <div class="p-6 space-y-5">
+                                <div class="flex items-center justify-between">
+                                    <div>
+                                        <h4 class="text-[10px] text-gray-400 uppercase tracking-wider font-semibold">Active Design State</h4>
+                                        <p class="text-sm font-bold text-gray-900">AI Health UI Screen</p>
+                                    </div>
+                                    <span class="px-2 py-0.5 rounded bg-emerald-50 border border-emerald-200 text-[10px] text-emerald-700 font-medium">99.8% Perfect</span>
+                                </div>
+
+                                <!-- UI Element Visualization -->
+                                <div class="space-y-2 p-4 rounded-xl bg-gray-50 border border-gray-200">
+                                    <div class="flex justify-between items-center text-xs">
+                                        <span class="text-gray-500 font-medium">Diagnostic Signal</span>
+                                        <span class="text-indigo-600 font-semibold">Triage Analytics</span>
+                                    </div>
+                                    <div class="h-12 flex items-end gap-1.5 pt-2">
+                                        <div class="flex-1 bg-gray-200 h-6 rounded-t transition-all hover:bg-indigo-600 duration-300"></div>
+                                        <div class="flex-1 bg-gray-200 h-10 rounded-t transition-all hover:bg-indigo-600 duration-300"></div>
+                                        <div class="flex-1 bg-indigo-600 h-12 rounded-t"></div>
+                                        <div class="flex-1 bg-gray-200 h-8 rounded-t transition-all hover:bg-indigo-600 duration-300"></div>
+                                        <div class="flex-1 bg-gray-200 h-5 rounded-t transition-all hover:bg-indigo-600 duration-300"></div>
+                                    </div>
+                                </div>
+
+                                <!-- UI Elements Showcase Grid -->
+                                <div class="grid grid-cols-2 gap-3">
+                                    <div class="p-3 rounded-lg bg-gray-50 border border-gray-100 text-center">
+                                        <p class="text-[9px] text-gray-400 uppercase font-bold">Typography Token</p>
+                                        <p class="text-xs font-semibold text-gray-800 mt-1">Inter Sans</p>
+                                    </div>
+                                    <div class="p-3 rounded-lg bg-gray-50 border border-gray-100 text-center">
+                                        <p class="text-[9px] text-gray-400 uppercase font-bold">Accent Color</p>
+                                        <p class="text-xs font-semibold text-indigo-600 mt-1">#4F46E5</p>
+                                    </div>
+                                </div>
+
+                                <div class="flex items-center gap-3 p-3 rounded-xl bg-gray-50 border border-gray-100">
+                                    <div class="w-8 h-8 rounded-lg bg-indigo-50 border border-indigo-100 text-indigo-600 flex items-center justify-center text-xs font-bold">
+                                        GH
+                                    </div>
+                                    <div class="flex-1">
+                                        <div class="h-2 w-16 bg-gray-300 rounded mb-1"></div>
+                                        <div class="h-1.5 w-24 bg-gray-200 rounded"></div>
+                                    </div>
+                                    <span class="px-2 py-0.5 text-[9px] bg-white text-gray-500 rounded border border-gray-200">Active</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Absolute Floating badge -->
+                        <div class="absolute -bottom-6 -left-6 bg-white border border-gray-200 rounded-xl p-4 shadow-lg flex items-center gap-3 animate-bounce" style="animation-duration: 4s;">
+                            <div class="w-10 h-10 rounded-lg bg-emerald-50 text-emerald-600 border border-emerald-100 flex items-center justify-center text-lg">
+                                <i class="fa-solid fa-bolt"></i>
+                            </div>
+                            <div>
+                                <h5 class="text-xs font-bold text-gray-900">Simple & Clean</h5>
+                                <p class="text-[10px] text-gray-500">Human-Centric Approach</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="py-20 border-t border-gray-100 bg-gray-50/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Left: Profile Overview Card -->
+                <div class="lg:col-span-5 space-y-6">
+                    <div class="relative rounded-2xl border border-gray-200 overflow-hidden bg-white p-8 text-center space-y-6 shadow-sm">
+                        <!-- Pure Minimal Header Line -->
+                        <div class="absolute top-0 left-0 right-0 h-1 bg-indigo-600"></div>
+                        
+                        <!-- Clean Initials Concept -->
+                        <div class="mx-auto w-24 h-24 rounded-full bg-indigo-50 border border-indigo-100 flex items-center justify-center shadow-inner">
+                            <div class="text-center">
+                                <span class="font-heading font-extrabold text-2xl text-indigo-600">GH</span>
+                                <span class="text-[9px] text-gray-400 block font-bold uppercase tracking-wider">UI/UX + AI</span>
+                            </div>
+                        </div>
+
+                        <div>
+                            <h3 class="text-xl font-heading font-bold text-gray-900">Gargi Harnaskar</h3>
+                            <p class="text-xs text-indigo-600 mt-1 font-semibold uppercase tracking-wider">AI & Data Science Student & UI/UX Designer</p>
+                        </div>
+
+                        <!-- Micro Contacts Info Grid -->
+                        <div class="grid grid-cols-1 gap-2 pt-4 border-t border-gray-100 text-left text-sm text-gray-600">
+                            <div class="flex items-center gap-3 px-3 py-2 rounded-lg bg-gray-50 border border-gray-100">
+                                <i class="fa-solid fa-envelope text-indigo-600 w-4"></i>
+                                <span class="truncate text-xs">gargijharnaskar99@gmail.com</span>
+                            </div>
+                            <div class="flex items-center gap-3 px-3 py-2 rounded-lg bg-gray-50 border border-gray-100">
+                                <i class="fa-solid fa-phone text-brand-accent w-4"></i>
+                                <span class="text-xs">+91 9834200103</span>
+                            </div>
+                            <div class="flex items-center gap-3 px-3 py-2 rounded-lg bg-gray-50 border border-gray-100">
+                                <i class="fa-solid fa-location-dot text-indigo-400 w-4"></i>
+                                <span class="text-xs">Pune, India</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: About Me Bio and Philosophy -->
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-50 text-indigo-700 text-xs font-semibold uppercase">
+                        <i class="fa-solid fa-user text-[10px]"></i> About Me
+                    </div>
+                    <h2 class="text-3xl sm:text-4xl font-heading font-bold text-gray-900 tracking-tight">
+                        Bridging Artificial Intelligence & User Design
+                    </h2>
+                    
+                    <p class="text-gray-600 text-base sm:text-lg leading-relaxed font-light">
+                        I am an <strong class="text-gray-900 font-semibold">AI & Data Science undergraduate</strong> with a deep passion for designing clean, intuitive, and user-centric digital experiences. I believe beautiful design shouldn't be random—it should be a science of patterns, logical interaction rules, and absolute clarity.
+                    </p>
+                    <p class="text-gray-500 text-sm leading-relaxed">
+                        My analytical computer-science background empowers me to leverage user analytics, perform structural user research, and wireframe pages systematically. I enjoy engineering component-driven Figma systems and Framer prototypes to make complex ideas highly functional and delightful to use.
+                    </p>
+
+                    <!-- Core Goals Checklist -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4">
+                        <div class="flex items-start gap-3">
+                            <div class="w-5 h-5 rounded bg-emerald-50 text-emerald-600 border border-emerald-100 flex items-center justify-center mt-1 text-xs">
+                                <i class="fa-solid fa-check"></i>
+                            </div>
+                            <p class="text-xs text-gray-600"><strong class="text-gray-900">User-Centric AI</strong>: Structuring complex data into clean, friendly layouts.</p>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="w-5 h-5 rounded bg-emerald-50 text-emerald-600 border border-emerald-100 flex items-center justify-center mt-1 text-xs">
+                                <i class="fa-solid fa-check"></i>
+                            </div>
+                            <p class="text-xs text-gray-600"><strong class="text-gray-900">Figma Mastery</strong>: Building clean variables, grids, and layouts.</p>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="w-5 h-5 rounded bg-emerald-50 text-emerald-600 border border-emerald-100 flex items-center justify-center mt-1 text-xs">
+                                <i class="fa-solid fa-check"></i>
+                            </div>
+                            <p class="text-xs text-gray-600"><strong class="text-gray-900">Scalable Systems</strong>: Managing structural, consistent component tokens.</p>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="w-5 h-5 rounded bg-emerald-50 text-emerald-600 border border-emerald-100 flex items-center justify-center mt-1 text-xs">
+                                <i class="fa-solid fa-check"></i>
+                            </div>
+                            <p class="text-xs text-gray-600"><strong class="text-gray-900">Continuous Testing</strong>: Iterating flows based on real user actions.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 border-t border-gray-100 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto space-y-4 mb-16">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-50 text-indigo-700 text-xs font-semibold uppercase">
+                    <i class="fa-solid fa-compass text-[10px]"></i> Competencies
+                </div>
+                <h2 class="text-3xl sm:text-4xl font-heading font-bold text-gray-900 tracking-tight">
+                    Skills & Core Tools
+                </h2>
+                <p class="text-gray-500 text-sm sm:text-base font-light">
+                    An elegant stack balancing layout craft, development handoff standards, and data intelligence.
+                </p>
+            </div>
+
+            <!-- Skills Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                
+                <!-- Category 1: Design Craft -->
+                <div class="premium-card p-6 rounded-2xl space-y-6">
+                    <div class="w-12 h-12 rounded-xl bg-indigo-50 text-indigo-600 border border-indigo-100 flex items-center justify-center text-xl">
+                        <i class="fa-solid fa-pencil-ruler"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-lg font-heading font-bold text-gray-900">Design Craft</h3>
+                        <p class="text-xs text-gray-400 mt-1">Primary execution mechanics</p>
+                    </div>
+                    <div class="space-y-4">
+                        <div class="space-y-2">
+                            <div class="flex justify-between text-xs text-gray-600 font-medium">
+                                <span>UI Design & Layout</span>
+                                <span class="text-gray-900">95%</span>
+                            </div>
+                            <div class="h-1.5 w-full bg-gray-100 rounded-full overflow-hidden">
+                                <div class="h-full bg-indigo-600 rounded-full" style="width: 95%;"></div>
+                            </div>
+                        </div>
+                        <div class="space-y-2">
+                            <div class="flex justify-between text-xs text-gray-600 font-medium">
+                                <span>UX Strategy & Research</span>
+                                <span class="text-gray-900">85%</span>
+                            </div>
+                            <div class="h-1.5 w-full bg-gray-100 rounded-full overflow-hidden">
+                                <div class="h-full bg-indigo-600 rounded-full" style="width: 85%;"></div>
+                            </div>
+                        </div>
+                        <div class="space-y-2">
+                            <div class="flex justify-between text-xs text-gray-600 font-medium">
+                                <span>Wireframing & Flow-mapping</span>
+                                <span class="text-gray-900">90%</span>
+                            </div>
+                            <div class="h-1.5 w-full bg-gray-100 rounded-full overflow-hidden">
+                                <div class="h-full bg-indigo-600 rounded-full" style="width: 90%;"></div>
+                            </div>
+                        </div>
+                        <div class="space-y-2">
+                            <div class="flex justify-between text-xs text-gray-600 font-medium">
+                                <span>Design Systems & Tokens</span>
+                                <span class="text-gray-900">92%</span>
+                            </div>
+                            <div class="h-1.5 w-full bg-gray-100 rounded-full overflow-hidden">
+                                <div class="h-full bg-indigo-600 rounded-full" style="width: 92%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Category 2: Software & Tools -->
+                <div class="premium-card p-6 rounded-2xl space-y-6">
+                    <div class="w-12 h-12 rounded-xl bg-emerald-50 text-emerald-600 border border-emerald-100 flex items-center justify-center text-xl">
+                        <i class="fa-solid fa-laptop-code"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-lg font-heading font-bold text-gray-900">Tools Platform</h3>
+                        <p class="text-xs text-gray-400 mt-1">Software of everyday design execution</p>
+                    </div>
+                    <div class="grid grid-cols-2 gap-3">
+                        <div class="p-3 bg-gray-50 rounded-xl border border-gray-200 flex items-center gap-2.5">
+                            <i class="fa-brands fa-figma text-orange-500 text-lg"></i>
+                            <div>
+                                <h4 class="text-xs font-bold text-gray-900">Figma</h4>
+                                <span class="text-[9px] text-gray-400">Expert</span>
+                            </div>
+                        </div>
+                        <div class="p-3 bg-gray-50 rounded-xl border border-gray-200 flex items-center gap-2.5">
+                            <i class="fa-solid fa-cube text-indigo-500 text-lg"></i>
+                            <div>
+                                <h4 class="text-xs font-bold text-gray-900">Framer</h4>
+                                <span class="text-[9px] text-gray-400">Advanced</span>
+                            </div>
+                        </div>
+                        <div class="p-3 bg-gray-50 rounded-xl border border-gray-200 flex items-center gap-2.5">
+                            <i class="fa-solid fa-palette text-cyan-500 text-lg"></i>
+                            <div>
+                                <h4 class="text-xs font-bold text-gray-900">Canva</h4>
+                                <span class="text-[9px] text-gray-400">Expert</span>
+                            </div>
+                        </div>
+                        <div class="p-3 bg-gray-50 rounded-xl border border-gray-200 flex items-center gap-2.5">
+                            <i class="fa-solid fa-image text-blue-500 text-lg"></i>
+                            <div>
+                                <h4 class="text-xs font-bold text-gray-900">Photoshop</h4>
+                                <span class="text-[9px] text-gray-400">Intermediate</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-3 rounded-lg bg-gray-50 border border-gray-100">
+                        <p class="text-[10px] text-gray-500 leading-relaxed font-light">
+                            <i class="fa-solid fa-circle-info text-indigo-500 mr-1"></i> Familiar with fundamental HTML5, CSS3, & Tailwind values to support engineering team collaborations.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Category 3: Analytical Mindset -->
+                <div class="premium-card p-6 rounded-2xl space-y-6">
+                    <div class="w-12 h-12 rounded-xl bg-purple-50 text-purple-600 border border-purple-100 flex items-center justify-center text-xl">
+                        <i class="fa-solid fa-brain"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-lg font-heading font-bold text-gray-900">AI & Analytics</h3>
+                        <p class="text-xs text-gray-400 mt-1">Unique student mindset</p>
+                    </div>
+                    <ul class="space-y-3">
+                        <li class="flex items-start gap-2.5 text-xs text-gray-600">
+                            <i class="fa-solid fa-shield-halved text-indigo-500 mt-0.5"></i>
+                            <span>Data Literacy for UX metrics tracking.</span>
+                        </li>
+                        <li class="flex items-start gap-2.5 text-xs text-gray-600">
+                            <i class="fa-solid fa-shield-halved text-indigo-500 mt-0.5"></i>
+                            <span>Structuring data layouts to display complex analytical models.</span>
+                        </li>
+                        <li class="flex items-start gap-2.5 text-xs text-gray-600">
+                            <i class="fa-solid fa-shield-halved text-indigo-500 mt-0.5"></i>
+                            <span>Formulating A/B user test targets using mathematical logic.</span>
+                        </li>
+                    </ul>
+                    <div class="h-[1px] bg-gray-100"></div>
+                    <div class="flex flex-wrap gap-1.5">
+                        <span class="text-[10px] px-2 py-1 bg-gray-50 border border-gray-200 text-gray-500 rounded">Python</span>
+                        <span class="text-[10px] px-2 py-1 bg-gray-50 border border-gray-200 text-gray-500 rounded">R Language</span>
+                        <span class="text-[10px] px-2 py-1 bg-gray-50 border border-gray-200 text-gray-500 rounded">Machine Learning</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Design Process Section -->
+    <section id="process" class="py-20 border-t border-b border-gray-100 bg-gray-50/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto space-y-4 mb-16">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-50 text-indigo-700 text-xs font-semibold uppercase">
+                    <i class="fa-solid fa-terminal text-[10px]"></i> Process Blueprint
+                </div>
+                <h2 class="text-3xl sm:text-4xl font-heading font-bold text-gray-900 tracking-tight">
+                    How I Approach Design
+                </h2>
+                <p class="text-gray-500 text-sm sm:text-base font-light">
+                    Every element must serve a clean structural goal. Click through my 6-step human-centric workflow stages.
+                </p>
+            </div>
+
+            <!-- Custom Process Steps (Light Theme Variant) -->
+            <div class="grid grid-cols-2 md:grid-cols-6 gap-3 mb-10">
+                <button onclick="switchProcess(1)" id="btn-proc-1" class="process-btn px-4 py-3 rounded-xl border border-indigo-600 bg-indigo-50 text-indigo-700 text-xs font-bold text-center transition-all duration-300">
+                    <span class="block text-[10px] text-indigo-600 uppercase tracking-widest font-bold mb-1">01</span>
+                    Research
+                </button>
+                <button onclick="switchProcess(2)" id="btn-proc-2" class="process-btn px-4 py-3 rounded-xl border border-gray-200 bg-white text-gray-500 text-xs font-bold text-center hover:border-indigo-600 transition-all duration-300">
+                    <span class="block text-[10px] text-gray-400 uppercase tracking-widest font-bold mb-1">02</span>
+                    Wireframes
+                </button>
+                <button onclick="switchProcess(3)" id="btn-proc-3" class="process-btn px-4 py-3 rounded-xl border border-gray-200 bg-white text-gray-500 text-xs font-bold text-center hover:border-indigo-600 transition-all duration-300">
+                    <span class="block text-[10px] text-gray-400 uppercase tracking-widest font-bold mb-1">03</span>
+                    High Fidelity UI
+                </button>
+                <button onclick="switchProcess(4)" id="btn-proc-4" class="process-btn px-4 py-3 rounded-xl border border-gray-200 bg-white text-gray-500 text-xs font-bold text-center hover:border-indigo-600 transition-all duration-300">
+                    <span class="block text-[10px] text-gray-400 uppercase tracking-widest font-bold mb-1">04</span>
+                    Prototype
+                </button>
+                <button onclick="switchProcess(5)" id="btn-proc-5" class="process-btn px-4 py-3 rounded-xl border border-gray-200 bg-white text-gray-500 text-xs font-bold text-center hover:border-indigo-600 transition-all duration-300">
+                    <span class="block text-[10px] text-gray-400 uppercase tracking-widest font-bold mb-1">05</span>
+                    Testing
+                </button>
+                <button onclick="switchProcess(6)" id="btn-proc-6" class="process-btn px-4 py-3 rounded-xl border border-gray-200 bg-white text-gray-500 text-xs font-bold text-center hover:border-indigo-600 transition-all duration-300">
+                    <span class="block text-[10px] text-gray-400 uppercase tracking-widest font-bold mb-1">06</span>
+                    Iteration
+                </button>
+            </div>
+
+            <!-- Dynamic Steps Container (Light Minimalist) -->
+            <div class="relative bg-white border border-gray-200 rounded-2xl p-6 sm:p-10 shadow-sm overflow-hidden min-h-[300px]">
+                
+                <div class="absolute -right-24 -bottom-24 w-80 h-80 bg-indigo-50 rounded-full blur-3xl opacity-30"></div>
+
+                <!-- STEP 1: RESEARCH -->
+                <div id="step-proc-1" class="process-content space-y-6">
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-xl bg-indigo-50 border border-indigo-100 text-indigo-600 flex items-center justify-center text-xl font-bold">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                        </div>
+                        <div>
+                            <span class="text-xs font-mono text-indigo-600 tracking-widest uppercase font-bold">Phase One</span>
+                            <h3 class="text-xl sm:text-2xl font-heading font-bold text-gray-900">Discovery & User Research</h3>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 pt-4">
+                        <div class="space-y-3">
+                            <p class="text-sm text-gray-600 leading-relaxed font-light">
+                                I start every project by identifying actual user challenges, context constraints, and business goals. By organizing systematic user questionnaires, I highlight specific functional friction elements.
+                            </p>
+                            <p class="text-sm text-gray-400">
+                                This ensures designs are structured based on clean scientific research instead of simple assumptions.
+                            </p>
+                        </div>
+                        <div class="bg-gray-50 border border-gray-200 rounded-xl p-4 space-y-3 text-xs text-gray-600">
+                            <div class="font-bold text-gray-800">Key Artifacts:</div>
+                            <div class="flex items-center gap-2"><i class="fa-solid fa-chevron-right text-indigo-600"></i> User Personas & Empathy Charts</div>
+                            <div class="flex items-center gap-2"><i class="fa-solid fa-chevron-right text-indigo-600"></i> Pain-point maps & feature checklists</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- STEP 2: WIREFRAMES -->
+                <div id="step-proc-2" class="process-content hidden space-y-6">
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-xl bg-indigo-50 border border-indigo-100 text-indigo-600 flex items-center justify-center text-xl font-bold">
+                            <i class="fa-solid fa-layer-group"></i>
+                        </div>
+                        <div>
+                            <span class="text-xs font-mono text-indigo-600 tracking-widest uppercase font-bold">Phase Two</span>
+                            <h3 class="text-xl sm:text-2xl font-heading font-bold text-gray-900">Lo-Fi Wireframing & Page Structure</h3>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 pt-4">
+                        <div class="space-y-3">
+                            <p class="text-sm text-gray-600 leading-relaxed font-light">
+                                Once constraints are set, I develop simple wireframes. This establishes clean navigation systems, element priority, and structured grids without getting distracted by visual themes.
+                            </p>
+                            <p class="text-sm text-gray-400">
+                                This focuses strictly on clear interactions, ensuring that primary layouts are easily understandable.
+                            </p>
+                        </div>
+                        <div class="bg-gray-50 border border-gray-200 rounded-xl p-4 space-y-3 text-xs text-gray-600">
+                            <div class="font-bold text-gray-800">Key Artifacts:</div>
+                            <div class="flex items-center gap-2"><i class="fa-solid fa-chevron-right text-indigo-600"></i> Grayscale Wireframe Blueprints</div>
+                            <div class="flex items-center gap-2"><i class="fa-solid fa-chevron-right text-indigo-600"></i> Flow Diagrams & User Navigation Loops</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- STEP 3: HIGH FIDELITY -->
+                <div id="step-proc-3" class="process-content hidden space-y-6">
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-xl bg-indigo-50 border border-indigo-100 text-indigo-600 flex items-center justify-center text-xl font-bold">
+                            <i class="fa-solid fa-wand-magic-sparkles"></i>
+                        </div>
+                        <div>
+                            <span class="text-xs font-mono text-indigo-600 tracking-widest uppercase font-bold">Phase Three</span>
+                            <h3 class="text-xl sm:text-2xl font-heading font-bold text-gray-900">High Fidelity UI Design</h3>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 pt-4">
+                        <div class="space-y-3">
+                            <p class="text-sm text-gray-600 leading-relaxed font-light">
+                                This is where layouts turn into high-quality visual platforms. I choose structured typography combinations, establish proper color contrast ratios, and design consistent components with extreme attention to detail.
+                            </p>
+                            <p class="text-sm text-gray-400">
+                                Enforcing strict Figma variable rules and grid values allows for extremely clean developer handoffs.
+                            </p>
+                        </div>
+                        <div class="bg-gray-50 border border-gray-200 rounded-xl p-4 space-y-3 text-xs text-gray-600">
+                            <div class="font-bold text-gray-800">Key Artifacts:</div>
+                            <div class="flex items-center gap-2"><i class="fa-solid fa-chevron-right text-indigo-600"></i> Beautiful Theme Design Guides</div>
+                            <div class="flex items-center gap-2"><i class="fa-solid fa-chevron-right text-indigo-600"></i> Flexible Component & Pattern Libraries</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- STEP 4: PROTOTYPE -->
+                <div id="step-proc-4" class="process-content hidden space-y-6">
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-xl bg-indigo-50 border border-indigo-100 text-indigo-600 flex items-center justify-center text-xl font-bold">
+                            <i class="fa-solid fa-square-share-nodes"></i>
+                        </div>
+                        <div>
+                            <span class="text-xs font-mono text-indigo-600 tracking-widest uppercase font-bold">Phase Four</span>
+                            <h3 class="text-xl sm:text-2xl font-heading font-bold text-gray-900">Interactive Prototyping</h3>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 pt-4">
+                        <div class="space-y-3">
+                            <p class="text-sm text-gray-600 leading-relaxed font-light">
+                                Static cards don't represent a dynamic system. Using Figma's smart animate variables and Framer prototype models, I make realistic clickable mockups. This allows us to observe exact transition parameters.
+                            </p>
+                            <p class="text-sm text-gray-400">
+                                This verifies screen flow consistency, confirming elements respond exactly as expected.
+                            </p>
+                        </div>
+                        <div class="bg-gray-50 border border-gray-200 rounded-xl p-4 space-y-3 text-xs text-gray-600">
+                            <div class="font-bold text-gray-800">Key Artifacts:</div>
+                            <div class="flex items-center gap-2"><i class="fa-solid fa-chevron-right text-indigo-600"></i> Complete Multi-Device Clickable Prototypes</div>
+                            <div class="flex items-center gap-2"><i class="fa-solid fa-chevron-right text-indigo-600"></i> Micro-interaction Hover & Active States</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- STEP 5: TESTING -->
+                <div id="step-proc-5" class="process-content hidden space-y-6">
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-xl bg-indigo-50 border border-indigo-100 text-indigo-600 flex items-center justify-center text-xl font-bold">
+                            <i class="fa-solid fa-vial"></i>
+                        </div>
+                        <div>
+                            <span class="text-xs font-mono text-indigo-600 tracking-widest uppercase font-bold">Phase Five</span>
+                            <h3 class="text-xl sm:text-2xl font-heading font-bold text-gray-900">User Testing & Usability Validation</h3>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 pt-4">
+                        <div class="space-y-3">
+                            <p class="text-sm text-gray-600 leading-relaxed font-light">
+                                I present clickable models to audience segments to test accessibility levels. Tracking task steps and recording friction hotspots helps us find hidden usability obstacles.
+                            </p>
+                            <p class="text-sm text-gray-400">
+                                Testing ensures that products can gracefully adapt to shifting user expectations over time.
+                            </p>
+                        </div>
+                        <div class="bg-gray-50 border border-gray-200 rounded-xl p-4 space-y-3 text-xs text-gray-600">
+                            <div class="font-bold text-gray-800">Key Artifacts:</div>
+                            <div class="flex items-center gap-2"><i class="fa-solid fa-chevron-right text-indigo-600"></i> Usability evaluation reports</div>
+                            <div class="flex items-center gap-2"><i class="fa-solid fa-chevron-right text-indigo-600"></i> Corrected interface flow specifications</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- STEP 6: ITERATION -->
+                <div id="step-proc-6" class="process-content hidden space-y-6">
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-xl bg-indigo-50 border border-indigo-100 text-indigo-600 flex items-center justify-center text-xl font-bold">
+                            <i class="fa-solid fa-rotate"></i>
+                        </div>
+                        <div>
+                            <span class="text-xs font-mono text-indigo-600 tracking-widest uppercase font-bold">Phase Six</span>
+                            <h3 class="text-xl sm:text-2xl font-heading font-bold text-gray-900">Continuous Design Refinement</h3>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 pt-4">
+                        <div class="space-y-3">
+                            <p class="text-sm text-gray-600 leading-relaxed font-light">
+                                A design is never truly finished. Based on real user testing inputs, I iteratively update layout grids, balance button positions, and clarify copy targets.
+                            </p>
+                            <p class="text-sm text-gray-400">
+                                This structured loop guarantees clean results that match absolute product demands.
+                            </p>
+                        </div>
+                        <div class="bg-gray-50 border border-gray-200 rounded-xl p-4 space-y-3 text-xs text-gray-600">
+                            <div class="font-bold text-gray-800">Key Artifacts:</div>
+                            <div class="flex items-center gap-2"><i class="fa-solid fa-chevron-right text-indigo-600"></i> Final, clean components optimized for handoff</div>
+                            <div class="flex items-center gap-2"><i class="fa-solid fa-chevron-right text-indigo-600"></i> Multi-viewport responsive adaptive maps</div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Studies / Selected Work Section -->
+    <section id="projects" class="py-20 relative bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto space-y-4 mb-16">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-50 text-indigo-700 text-xs font-semibold uppercase">
+                    <i class="fa-solid fa-briefcase text-[10px]"></i> Case Studies
+                </div>
+                <h2 class="text-3xl sm:text-4xl font-heading font-bold text-gray-900 tracking-tight">
+                    Concept Product Layouts
+                </h2>
+                <p class="text-gray-500 text-sm sm:text-base font-light">
+                    Explore detailed UI/UX concept blueprints built with logical wireframes, structured page rules, and custom interface elements.
+                </p>
+            </div>
+
+            <!-- Case Study Cards Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                
+                <!-- Project 1: AI Healthcare App -->
+                <div class="premium-card rounded-2xl overflow-hidden flex flex-col group shadow-sm bg-white">
+                    <div class="h-56 bg-gray-50 p-6 flex flex-col justify-between relative overflow-hidden border-b border-gray-100">
+                        <!-- Pure CSS Minimal Wireframe/Card display instead of dark glowing elements -->
+                        <div class="absolute right-6 -bottom-10 w-44 bg-white rounded-t-xl border-t border-x border-gray-200 p-2.5 transition-transform duration-300 group-hover:translate-y-[-6px]">
+                            <div class="flex justify-between items-center text-[7px] text-gray-400 mb-2">
+                                <span>AuraHealth AI</span>
+                                <i class="fa-solid fa-battery-half"></i>
+                            </div>
+                            <div class="space-y-1.5">
+                                <div class="p-1 rounded bg-indigo-50 border border-indigo-100 text-[8px] text-indigo-600 font-bold flex justify-between items-center">
+                                    <span>AI Assistant</span>
+                                    <span class="w-1.5 h-1.5 rounded-full bg-brand-accent animate-ping"></span>
+                                </div>
+                                <div class="h-2 bg-gray-100 rounded w-3/4"></div>
+                                <div class="h-1 bg-gray-50 rounded w-1/2"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <span class="px-2.5 py-1 rounded-full bg-indigo-50 border border-indigo-100 text-[10px] text-indigo-600 font-bold uppercase tracking-wider">AI Healthcare App</span>
+                        </div>
+                        <div class="max-w-[50%]">
+                            <h3 class="text-xl font-heading font-extrabold text-gray-900">AuraHealth</h3>
+                            <p class="text-xs text-gray-500 mt-1">Symptom AI, Profiles, and Appointments</p>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+                        <p class="text-xs text-gray-600 leading-relaxed font-light">
+                            Designed clean, simple login, home, medical appointment, and profile interfaces to organize complex medical details into friendly, responsive patient actions.
+                        </p>
+                        <div class="flex flex-wrap gap-1.5 pt-2">
+                            <span class="text-[10px] px-2 py-0.5 bg-gray-50 border border-gray-200 text-gray-600 rounded">Figma</span>
+                            <span class="text-[10px] px-2 py-0.5 bg-gray-50 border border-gray-200 text-gray-600 rounded">UI/UX Design</span>
+                            <span class="text-[10px] px-2 py-0.5 bg-gray-50 border border-gray-200 text-gray-600 rounded">Layout Structure</span>
+                        </div>
+                        <button onclick="openCaseStudy('aurahealth')" class="w-full mt-2 py-3 rounded-xl bg-gray-50 hover:bg-indigo-600 hover:text-white border border-gray-200 hover:border-indigo-600 text-gray-700 text-xs font-semibold transition-all flex items-center justify-center gap-2">
+                            <span>Open Case Study details</span> <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Project 2: Coffee Shop Website -->
+                <div class="premium-card rounded-2xl overflow-hidden flex flex-col group shadow-sm bg-white">
+                    <div class="h-56 bg-gray-50 p-6 flex flex-col justify-between relative overflow-hidden border-b border-gray-100">
+                        <!-- Coffee theme mock layout -->
+                        <div class="absolute right-6 -bottom-10 w-44 bg-white rounded-t-xl border-t border-x border-gray-200 p-2.5 transition-transform duration-300 group-hover:translate-y-[-6px]">
+                            <div class="h-6 rounded bg-gray-50 flex items-center justify-between p-1">
+                                <div class="w-2 h-2 rounded-full bg-indigo-600"></div>
+                                <div class="h-1 w-8 bg-gray-200 rounded"></div>
+                            </div>
+                            <div class="h-10 mt-2 bg-gray-50 rounded border border-gray-100 flex items-center justify-center">
+                                <i class="fa-solid fa-mug-hot text-gray-400 text-xs"></i>
+                            </div>
+                        </div>
+                        <div>
+                            <span class="px-2.5 py-1 rounded-full bg-amber-50 border border-amber-100 text-[10px] text-amber-700 font-bold uppercase tracking-wider">Coffee Shop Website</span>
+                        </div>
+                        <div class="max-w-[50%]">
+                            <h3 class="text-xl font-heading font-extrabold text-gray-900">BeanCraft Coffee</h3>
+                            <p class="text-xs text-gray-500 mt-1">Responsive Menu & Easy Pre-orders</p>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+                        <p class="text-xs text-gray-600 leading-relaxed font-light">
+                            Created responsive layouts for desktop, tablet, and mobile browsers. Simplifies coffee orders with visual navigation patterns and straightforward checkout paths.
+                        </p>
+                        <div class="flex flex-wrap gap-1.5 pt-2">
+                            <span class="text-[10px] px-2 py-0.5 bg-gray-50 border border-gray-200 text-gray-600 rounded">Figma</span>
+                            <span class="text-[10px] px-2 py-0.5 bg-gray-50 border border-gray-200 text-gray-600 rounded">Responsive grids</span>
+                            <span class="text-[10px] px-2 py-0.5 bg-gray-50 border border-gray-200 text-gray-600 rounded">Pre-order Flow</span>
+                        </div>
+                        <button onclick="openCaseStudy('beancraft')" class="w-full mt-2 py-3 rounded-xl bg-gray-50 hover:bg-indigo-600 hover:text-white border border-gray-200 hover:border-indigo-600 text-gray-700 text-xs font-semibold transition-all flex items-center justify-center gap-2">
+                            <span>Open Case Study details</span> <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Project 3: Gym Fitness App -->
+                <div class="premium-card rounded-2xl overflow-hidden flex flex-col group shadow-sm bg-white">
+                    <div class="h-56 bg-gray-50 p-6 flex flex-col justify-between relative overflow-hidden border-b border-gray-100">
+                        <!-- Fitness Dashboard Mock -->
+                        <div class="absolute right-6 -bottom-10 w-44 bg-white rounded-t-xl border-t border-x border-gray-200 p-2.5 transition-transform duration-300 group-hover:translate-y-[-6px]">
+                            <div class="flex justify-between items-center text-[7px] text-gray-400 mb-1.5">
+                                <span>PulseFit Dashboard</span>
+                                <span>10:00 AM</span>
+                            </div>
+                            <div class="p-1 rounded bg-emerald-50 border border-emerald-100 text-center">
+                                <span class="text-[6px] text-emerald-700 uppercase tracking-widest block font-bold">Steps today</span>
+                                <p class="text-[10px] font-bold text-gray-950">9,420</p>
+                            </div>
+                        </div>
+                        <div>
+                            <span class="px-2.5 py-1 rounded-full bg-emerald-50 border border-emerald-100 text-[10px] text-emerald-700 font-bold uppercase tracking-wider">Gym Fitness App</span>
+                        </div>
+                        <div class="max-w-[50%]">
+                            <h3 class="text-xl font-heading font-extrabold text-gray-900">PulseFit Fitness</h3>
+                            <p class="text-xs text-gray-500 mt-1">Dashboard, Workout Logging, and Nutrition</p>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+                        <p class="text-xs text-gray-600 leading-relaxed font-light">
+                            An active layout constructed for athlete utility. Highlights glanceable typography hierarchy and extra-large interface tap points to prevent input mistakes during exercise sessions.
+                        </p>
+                        <div class="flex flex-wrap gap-1.5 pt-2">
+                            <span class="text-[10px] px-2 py-0.5 bg-gray-50 border border-gray-200 text-gray-600 rounded">Figma</span>
+                            <span class="text-[10px] px-2 py-0.5 bg-gray-50 border border-gray-200 text-gray-600 rounded">Dashboard UX</span>
+                            <span class="text-[10px] px-2 py-0.5 bg-gray-50 border border-gray-200 text-gray-600 rounded">Large tap targets</span>
+                        </div>
+                        <button onclick="openCaseStudy('pulsefit')" class="w-full mt-2 py-3 rounded-xl bg-gray-50 hover:bg-indigo-600 hover:text-white border border-gray-200 hover:border-indigo-600 text-gray-700 text-xs font-semibold transition-all flex items-center justify-center gap-2">
+                            <span>Open Case Study details</span> <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Project 4: VogueVault E-Commerce -->
+                <div class="premium-card rounded-2xl overflow-hidden flex flex-col group shadow-sm bg-white">
+                    <div class="h-56 bg-gray-50 p-6 flex flex-col justify-between relative overflow-hidden border-b border-gray-100">
+                        <!-- Store Mock -->
+                        <div class="absolute right-6 -bottom-10 w-44 bg-white rounded-t-xl border-t border-x border-gray-200 p-2.5 transition-transform duration-300 group-hover:translate-y-[-6px]">
+                            <div class="aspect-square w-full rounded bg-gray-50 flex items-center justify-center">
+                                <i class="fa-solid fa-shirt text-gray-400 text-base"></i>
+                            </div>
+                            <div class="flex justify-between items-center mt-1 text-[7px] text-gray-500">
+                                <span class="font-bold text-gray-800">Classic Shirt</span>
+                                <span class="text-indigo-600 font-bold">$149</span>
+                            </div>
+                        </div>
+                        <div>
+                            <span class="px-2.5 py-1 rounded-full bg-purple-50 border border-purple-100 text-[10px] text-purple-700 font-bold uppercase tracking-wider">E-Commerce Fashion App</span>
+                        </div>
+                        <div class="max-w-[50%]">
+                            <h3 class="text-xl font-heading font-extrabold text-gray-900">VogueVault</h3>
+                            <p class="text-xs text-gray-500 mt-1">Smart Sizing, Products, and Checkout</p>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+                        <p class="text-xs text-gray-600 leading-relaxed font-light">
+                            E-commerce interface prioritizing structured visual galleries and clear checkout stages. Features a clean multi-step cart layout to secure rapid purchases.
+                        </p>
+                        <div class="flex flex-wrap gap-1.5 pt-2">
+                            <span class="text-[10px] px-2 py-0.5 bg-gray-50 border border-gray-200 text-gray-600 rounded">Figma</span>
+                            <span class="text-[10px] px-2 py-0.5 bg-gray-50 border border-gray-200 text-gray-600 rounded">Multi-step forms</span>
+                            <span class="text-[10px] px-2 py-0.5 bg-gray-50 border border-gray-200 text-gray-600 rounded">Product grids</span>
+                        </div>
+                        <button onclick="openCaseStudy('voguevault')" class="w-full mt-2 py-3 rounded-xl bg-gray-50 hover:bg-indigo-600 hover:text-white border border-gray-200 hover:border-indigo-600 text-gray-700 text-xs font-semibold transition-all flex items-center justify-center gap-2">
+                            <span>Open Case Study details</span> <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Design System Interactive Token Playground Section -->
+    <section id="playground" class="py-20 bg-gray-50/50 border-t border-b border-gray-100 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Left Details -->
+                <div class="lg:col-span-5 space-y-6">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-50 text-indigo-700 text-xs font-semibold uppercase">
+                        <i class="fa-solid fa-shapes text-[10px]"></i> Interaction Sandbox
+                    </div>
+                    <h2 class="text-3xl sm:text-4xl font-heading font-bold text-gray-900 tracking-tight">
+                        Interactive Token Sandbox
+                    </h2>
+                    <p class="text-gray-600 text-sm leading-relaxed font-light">
+                        I build responsive, structured components based on flexible design system values. Test my interaction tokens below!
+                    </p>
+                    <p class="text-gray-500 text-xs leading-relaxed">
+                        Use the controllers on the right to dynamically swap primary color variables and border-radius settings. This validates how cleanly my layouts coordinate with web code parameters.
+                    </p>
+                    
+                    <div class="grid grid-cols-2 gap-4 pt-2">
+                        <div class="p-4 bg-white border border-gray-200 rounded-xl shadow-sm">
+                            <span class="text-[9px] text-gray-400 uppercase tracking-widest block font-bold">W3C Accessible</span>
+                            <span class="text-base font-bold text-gray-900">WCAG AAA Ratio</span>
+                        </div>
+                        <div class="p-4 bg-white border border-gray-200 rounded-xl shadow-sm">
+                            <span class="text-[9px] text-gray-400 uppercase tracking-widest block font-bold">Grid Pattern</span>
+                            <span class="text-base font-bold text-gray-900">8px Dynamic Grid</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Playground Sandbox -->
+                <div class="lg:col-span-7">
+                    <div class="bg-white rounded-2xl border border-gray-200 overflow-hidden shadow-md">
+                        <!-- Play header -->
+                        <div class="px-5 py-4 bg-gray-50 border-b border-gray-200 flex justify-between items-center">
+                            <div class="flex items-center gap-2">
+                                <span class="w-2.5 h-2.5 rounded-full bg-indigo-600 animate-pulse"></span>
+                                <span class="text-xs font-mono text-gray-500">gargi-system-variables.css</span>
+                            </div>
+                            <span class="text-[9px] px-2.5 py-0.5 rounded-full bg-indigo-50 border border-indigo-100 text-indigo-700 font-bold uppercase">Sandbox Controller</span>
+                        </div>
+
+                        <!-- Sandbox Controls & Display -->
+                        <div class="p-6 sm:p-8 space-y-6">
+                            
+                            <!-- Control Panel Grid -->
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 p-4 rounded-xl bg-gray-50 border border-gray-200">
+                                <div class="space-y-1.5">
+                                    <label class="text-[9px] text-gray-500 font-bold uppercase">Primary Accent Token</label>
+                                    <select id="sandbox-color" onchange="updateSandboxAccent()" class="w-full bg-white border border-gray-200 rounded-lg p-2.5 text-xs text-gray-800 focus:outline-none focus:border-indigo-600 shadow-sm">
+                                        <option value="indigo">Classic Indigo (#4F46E5)</option>
+                                        <option value="emerald">Fresh Emerald (#10B981)</option>
+                                        <option value="amber">Warm Amber (#F59E0B)</option>
+                                        <option value="rose">Soft Crimson (#F43F5E)</option>
+                                    </select>
+                                </div>
+                                <div class="space-y-1.5">
+                                    <label class="text-[9px] text-gray-500 font-bold uppercase">Border Radius Token</label>
+                                    <select id="sandbox-radius" onchange="updateSandboxRadius()" class="w-full bg-white border border-gray-200 rounded-lg p-2.5 text-xs text-gray-800 focus:outline-none focus:border-indigo-600 shadow-sm">
+                                        <option value="rounded-none">None (0px)</option>
+                                        <option value="rounded-lg">Large (8px)</option>
+                                        <option value="rounded-2xl">2X Large (16px) - Default</option>
+                                        <option value="rounded-full">Fully Circular (99px)</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <!-- Showcase Element Area -->
+                            <div class="space-y-3">
+                                <span class="text-[9px] text-gray-400 font-bold uppercase tracking-wider block">Element Render Preview</span>
+                                
+                                <div id="sandbox-target-card" class="p-6 rounded-2xl bg-white border border-gray-200 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 transition-all duration-300 shadow-inner">
+                                    <div class="space-y-1">
+                                        <div class="flex items-center gap-2">
+                                            <span id="sandbox-indicator" class="w-2.5 h-2.5 rounded-full bg-[#4F46E5]"></span>
+                                            <h4 class="text-sm font-bold text-gray-900">Active Variable Render</h4>
+                                        </div>
+                                        <p class="text-xs text-gray-500 font-light">Interact to verify scale adjustments and color application.</p>
+                                    </div>
+                                    <button id="sandbox-target-btn" class="px-5 py-2.5 rounded-2xl bg-[#4F46E5] text-white text-xs font-semibold shadow-sm transition-all duration-300 hover:scale-[1.02] active:scale-[0.98]">
+                                        Test Action Target
+                                    </button>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Me Section -->
+    <section id="why-me" class="py-20 relative bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto space-y-4 mb-16">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-50 text-indigo-700 text-xs font-semibold uppercase">
+                    <i class="fa-solid fa-award text-[10px]"></i> Competency Matrix
+                </div>
+                <h2 class="text-3xl sm:text-4xl font-heading font-bold text-gray-900 tracking-tight">
+                    Why Bring Me to Your Team?
+                </h2>
+                <p class="text-gray-500 text-sm sm:text-base font-light">
+                    How an AI & Data Science background elevates interface strategy.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Point 1 -->
+                <div class="premium-card p-6 rounded-2xl space-y-4 bg-white shadow-sm">
+                    <div class="w-10 h-10 rounded-lg bg-indigo-50 text-indigo-600 flex items-center justify-center text-lg">
+                        <i class="fa-solid fa-gauge-high"></i>
+                    </div>
+                    <h3 class="text-base font-heading font-bold text-gray-900">Rapid Concept Learner</h3>
+                    <p class="text-xs text-gray-600 leading-relaxed font-light">
+                        My deep programming and AI technical coursework trains me to digest complex platform structures and layout guidelines rapidly.
+                    </p>
+                </div>
+
+                <!-- Point 2 -->
+                <div class="premium-card p-6 rounded-2xl space-y-4 bg-white shadow-sm">
+                    <div class="w-10 h-10 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center text-lg">
+                        <i class="fa-solid fa-eye"></i>
+                    </div>
+                    <h3 class="text-base font-heading font-bold text-gray-900">Strong Visual Balance</h3>
+                    <p class="text-xs text-gray-600 leading-relaxed font-light">
+                        I balance typographic contrast, spacing patterns, consistent color sets, and responsive grid structures to ensure readability.
+                    </p>
+                </div>
+
+                <!-- Point 3 -->
+                <div class="premium-card p-6 rounded-2xl space-y-4 bg-white shadow-sm">
+                    <div class="w-10 h-10 rounded-lg bg-amber-50 text-amber-600 flex items-center justify-center text-lg">
+                        <i class="fa-solid fa-comments"></i>
+                    </div>
+                    <h3 class="text-base font-heading font-bold text-gray-900">Clean Communication</h3>
+                    <p class="text-xs text-gray-600 leading-relaxed font-light">
+                        I present design ideas and technical solutions in simple terms, bridging the gap between developers and stakeholders.
+                    </p>
+                </div>
+
+                <!-- Point 4 -->
+                <div class="premium-card p-6 rounded-2xl space-y-4 bg-white shadow-sm">
+                    <div class="w-10 h-10 rounded-lg bg-pink-50 text-pink-600 flex items-center justify-center text-lg">
+                        <i class="fa-solid fa-magnifying-glass-chart"></i>
+                    </div>
+                    <h3 class="text-base font-heading font-bold text-gray-900">Attention to Detail</h3>
+                    <p class="text-xs text-gray-600 leading-relaxed font-light">
+                        I audit responsive tap margins, typography sizes, grid alignment, padding values, and access levels to design functional products.
+                    </p>
+                </div>
+
+                <!-- Point 5 -->
+                <div class="premium-card p-6 rounded-2xl space-y-4 bg-white shadow-sm">
+                    <div class="w-10 h-10 rounded-lg bg-purple-50 text-purple-600 flex items-center justify-center text-lg">
+                        <i class="fa-solid fa-users"></i>
+                    </div>
+                    <h3 class="text-base font-heading font-bold text-gray-900">Collaborative Spirit</h3>
+                    <p class="text-xs text-gray-600 leading-relaxed font-light">
+                        I welcome feedback on layouts, coordinate smoothly with engineering pipelines, and design with handoff requirements in mind.
+                    </p>
+                </div>
+
+                <!-- Point 6 -->
+                <div class="premium-card p-6 rounded-2xl space-y-4 bg-white shadow-sm">
+                    <div class="w-10 h-10 rounded-lg bg-teal-50 text-teal-600 flex items-center justify-center text-lg">
+                        <i class="fa-solid fa-heart-pulse"></i>
+                    </div>
+                    <h3 class="text-base font-heading font-bold text-gray-900">Usability Focus</h3>
+                    <p class="text-xs text-gray-600 leading-relaxed font-light">
+                        I build layouts with user accessibility in mind, confirming final patterns are simple, understandable, and straightforward.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Contact Form Section -->
+    <section id="contact" class="py-20 bg-gray-50/50 border-t border-gray-100 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+                
+                <!-- Left: Contact Details -->
+                <div class="lg:col-span-5 space-y-8">
+                    <div class="space-y-4">
+                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-50 text-indigo-700 text-xs font-semibold uppercase">
+                            <i class="fa-solid fa-paper-plane text-[10px]"></i> Contact
+                        </div>
+                        <h2 class="text-3xl sm:text-4xl font-heading font-bold text-gray-900 tracking-tight">
+                            Let's build simple solutions
+                        </h2>
+                        <p class="text-gray-600 text-sm leading-relaxed font-light">
+                            I am actively seeking design internships, project tasks, and collaborative product partnerships.
+                        </p>
+                    </div>
+
+                    <!-- Direct Connect Channels -->
+                    <div class="space-y-3">
+                        <div class="flex items-center gap-4 p-4 rounded-xl bg-white border border-gray-200 shadow-sm">
+                            <div class="w-10 h-10 rounded-lg bg-indigo-50 text-indigo-600 flex items-center justify-center text-base">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div>
+                                <span class="text-[9px] text-gray-400 uppercase tracking-widest font-bold block">Send an Email</span>
+                                <a href="mailto:gargijharnaskar99@gmail.com" class="text-xs font-semibold text-gray-900 hover:text-indigo-600 transition-colors">gargijharnaskar99@gmail.com</a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center gap-4 p-4 rounded-xl bg-white border border-gray-200 shadow-sm">
+                            <div class="w-10 h-10 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center text-base">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div>
+                                <span class="text-[9px] text-gray-400 uppercase tracking-widest font-bold block">Call or Whatsapp</span>
+                                <a href="tel:+919834200103" class="text-xs font-semibold text-gray-900 hover:text-indigo-600 transition-colors">+91 9834200103</a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center gap-4 p-4 rounded-xl bg-white border border-gray-200 shadow-sm">
+                            <div class="w-10 h-10 rounded-lg bg-blue-50 text-blue-600 flex items-center justify-center text-base">
+                                <i class="fa-brands fa-linkedin-in"></i>
+                            </div>
+                            <div>
+                                <span class="text-[9px] text-gray-400 uppercase tracking-widest font-bold block">Connect Professional</span>
+                                <a href="https://linkedin.com" target="_blank" class="text-xs font-semibold text-gray-900 hover:text-indigo-600 transition-colors">Connect on LinkedIn</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Interactive Form -->
+                <div class="lg:col-span-7">
+                    <div class="bg-white border border-gray-200 rounded-2xl p-6 sm:p-8 shadow-sm">
+                        <h3 class="text-base font-heading font-bold text-gray-900 mb-6">Send a Message</h3>
+                        
+                        <form id="portfolio-contact-form" onsubmit="handleFormSubmission(event)" class="space-y-4">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div class="space-y-1.5">
+                                    <label class="text-[9px] text-gray-400 font-bold uppercase">Your Name</label>
+                                    <input type="text" id="contact-name" required class="w-full bg-gray-50 border border-gray-200 rounded-lg p-3 text-xs text-gray-900 focus:outline-none focus:border-indigo-600 focus:bg-white transition-all shadow-sm" placeholder="Gargi Harnaskar">
+                                </div>
+                                <div class="space-y-1.5">
+                                    <label class="text-[9px] text-gray-400 font-bold uppercase">Your Email</label>
+                                    <input type="email" id="contact-email" required class="w-full bg-gray-50 border border-gray-200 rounded-lg p-3 text-xs text-gray-900 focus:outline-none focus:border-indigo-600 focus:bg-white transition-all shadow-sm" placeholder="you@company.com">
+                                </div>
+                            </div>
+
+                            <div class="space-y-1.5">
+                                <label class="text-[9px] text-gray-400 font-bold uppercase">Opportunity Category</label>
+                                <select id="contact-project" class="w-full bg-gray-50 border border-gray-200 rounded-lg p-3 text-xs text-gray-900 focus:outline-none focus:border-indigo-600 focus:bg-white transition-all shadow-sm">
+                                    <option value="internship">UI/UX Design Internship</option>
+                                    <option value="freelance">Freelance Project</option>
+                                    <option value="startup">Startup Collaboration</option>
+                                    <option value="chat">General Query / Coffee Chat</option>
+                                </select>
+                            </div>
+
+                            <div class="space-y-1.5">
+                                <label class="text-[9px] text-gray-400 font-bold uppercase">Message Details</label>
+                                <textarea id="contact-message" required rows="4" class="w-full bg-gray-50 border border-gray-200 rounded-lg p-3 text-xs text-gray-900 focus:outline-none focus:border-indigo-600 focus:bg-white transition-all shadow-sm" placeholder="Hi Gargi, we are looking for a designer to support our product tasks..."></textarea>
+                            </div>
+
+                            <button type="submit" class="w-full py-4 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-semibold shadow-sm transition-all flex items-center justify-center gap-2">
+                                <span>Submit Details</span> <i class="fa-solid fa-paper-plane text-[10px]"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CASE STUDY OVERLAY MODAL (Light theme) -->
+    <div id="case-study-modal" class="fixed inset-0 z-50 hidden bg-gray-900/40 backdrop-blur-md overflow-y-auto p-4 sm:p-6 lg:p-8">
+        <div class="max-w-4xl mx-auto bg-white rounded-2xl border border-gray-200 overflow-hidden shadow-2xl relative mt-4 mb-12">
+            <!-- Modal Header Sticky banner -->
+            <div class="sticky top-0 z-10 bg-white/90 backdrop-blur-md border-b border-gray-100 px-6 py-4 flex items-center justify-between">
+                <div class="flex items-center gap-3">
+                    <span id="modal-tag" class="text-[9px] uppercase font-bold tracking-widest px-2.5 py-0.5 rounded-full bg-indigo-50 border border-indigo-100 text-indigo-700">PROJECT</span>
+                    <h3 id="modal-title" class="text-sm sm:text-base font-heading font-extrabold text-gray-900">Project Blueprint</h3>
+                </div>
+                <button onclick="closeCaseStudy()" class="w-8 h-8 rounded-lg bg-gray-50 hover:bg-gray-100 text-gray-500 hover:text-gray-900 flex items-center justify-center transition-colors border border-gray-200">
+                    <i class="fa-solid fa-xmark text-base"></i>
+                </button>
+            </div>
+
+            <!-- Modal Content (Dynamically updated via JS) -->
+            <div id="modal-content-body" class="p-6 sm:p-10 space-y-8">
+                <!-- Case Study Details dynamically load here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Light Theme Toast Container -->
+    <div id="toast-container" class="fixed bottom-6 right-6 z-50 space-y-2"></div>
+
+    <!-- Footer Section -->
+    <footer class="border-t border-gray-100 py-12 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                
+                <div class="flex items-center gap-3">
+                    <div class="w-8 h-8 rounded-lg bg-indigo-600 text-white font-bold flex items-center justify-center text-sm">
+                        G
+                    </div>
+                    <div>
+                        <span class="text-sm font-heading font-bold text-gray-900 block">Gargi Harnaskar</span>
+                        <span class="text-[10px] text-gray-400 block">AI Student & Product Designer</span>
+                    </div>
+                </div>
+
+                <div class="flex flex-wrap justify-center gap-6 text-xs text-gray-500">
+                    <a href="#about" class="hover:text-indigo-600 transition-colors">About</a>
+                    <a href="#projects" class="hover:text-indigo-600 transition-colors">Projects</a>
+                    <a href="#skills" class="hover:text-indigo-600 transition-colors">Skills</a>
+                    <a href="#process" class="hover:text-indigo-600 transition-colors">Process</a>
+                    <a href="#playground" class="hover:text-indigo-600 transition-colors">Playground</a>
+                    <a href="#why-me" class="hover:text-indigo-600 transition-colors">Why Me</a>
+                </div>
+
+                <div class="text-[10px] text-gray-400 text-center md:text-right">
+                    <p>&copy; 2026 Gargi Harnaskar. Designed with clean modular layouts.</p>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactivity Scripting -->
+    <script>
+        // Toggle Mobile Menu representation
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Interactive Process flow selection logic
+        function switchProcess(stepNumber) {
+            document.querySelectorAll('.process-btn').forEach(btn => {
+                btn.classList.remove('border-indigo-600', 'bg-indigo-50', 'text-indigo-700');
+                btn.classList.add('border-gray-200', 'bg-white', 'text-gray-500');
+                
+                const stepText = btn.querySelector('span');
+                if (stepText) {
+                    stepText.classList.remove('text-indigo-600');
+                    stepText.classList.add('text-gray-400');
+                }
+            });
+
+            const activeBtn = document.getElementById(`btn-proc-${stepNumber}`);
+            activeBtn.classList.add('border-indigo-600', 'bg-indigo-50', 'text-indigo-700');
+            activeBtn.classList.remove('border-gray-200', 'bg-white', 'text-gray-500');
+            
+            const activeStepText = activeBtn.querySelector('span');
+            if (activeStepText) {
+                activeStepText.classList.add('text-indigo-600');
+                activeStepText.classList.remove('text-gray-400');
+            }
+
+            document.querySelectorAll('.process-content').forEach(content => {
+                content.classList.add('hidden');
+            });
+            document.getElementById(`step-proc-${stepNumber}`).classList.remove('hidden');
+        }
+
+        // Custom sandbox interactive visualizer rules
+        function updateSandboxAccent() {
+            const select = document.getElementById('sandbox-color');
+            const targetBtn = document.getElementById('sandbox-target-btn');
+            const targetIndicator = document.getElementById('sandbox-indicator');
+            const selectVal = select.value;
+
+            if (selectVal === 'indigo') {
+                targetBtn.style.backgroundColor = '#4F46E5';
+                targetIndicator.style.backgroundColor = '#4F46E5';
+            } else if (selectVal === 'emerald') {
+                targetBtn.style.backgroundColor = '#10B981';
+                targetIndicator.style.backgroundColor = '#10B981';
+            } else if (selectVal === 'amber') {
+                targetBtn.style.backgroundColor = '#F59E0B';
+                targetIndicator.style.backgroundColor = '#F59E0B';
+            } else if (selectVal === 'rose') {
+                targetBtn.style.backgroundColor = '#F43F5E';
+                targetIndicator.style.backgroundColor = '#F43F5E';
+            }
+        }
+
+        function updateSandboxRadius() {
+            const select = document.getElementById('sandbox-radius');
+            const targetCard = document.getElementById('sandbox-target-card');
+            const targetBtn = document.getElementById('sandbox-target-btn');
+            const radiusValue = select.value;
+
+            const classesToRemove = ['rounded-none', 'rounded-lg', 'rounded-2xl', 'rounded-full'];
+            classesToRemove.forEach(cls => {
+                targetCard.classList.remove(cls);
+                targetBtn.classList.remove(cls);
+            });
+
+            targetCard.classList.add(radiusValue);
+            targetBtn.classList.add(radiusValue);
+        }
+
+        // Clean Light Case Studies database
+        const caseStudiesData = {
+            aurahealth: {
+                title: "AuraHealth Diagnostic Application Flow",
+                tag: "AI HEALTHCARE APP",
+                problem: "Hiring managers need to see clean user flows for complex products. AuraHealth addresses patient onboarding and medical symptom tracking with structured, clear patterns.",
+                role: "UI/UX Designer",
+                tools: "Figma (Auto-layout, Style guides)",
+                userResearch: "Simulated research feedback highlighting how visual diagnostic checklists and clear step progress values ease user anxieties during healthcare searches.",
+                designDecisions: [
+                    "Created clear step-by-step forms to present onboarding selections clearly.",
+                    "Designed appointment matching cards displaying doctor bios and calendar slots concisely.",
+                    "Enforced high-contrast typography scaling using Inter for readability."
+                ],
+                screens: [
+                    { name: "Patient Login Onboarding", detail: "Simple input frames with immediate, helpful error-prevention text values." },
+                    { name: "Diagnostic Target Screen", detail: "Guides users smoothly through symptom tracking with conversational selector states." },
+                    { name: "Doctor Profile Directory", detail: "Exhibits filter parameters to locate available local specialists rapidly." },
+                    { name: "Instant Appointment Booking", detail: "Presents clear chronological calendar columns for simple action choice." }
+                ],
+                wireframes: "Grayscale layout approach prioritizes centered layout balance, consistent 44px active height inputs, and clean secondary action buttons."
+            },
+            beancraft: {
+                title: "BeanCraft Premium Specialty Cafe Page",
+                tag: "COFFEE SHOP WEBSITE",
+                problem: "Specialty web pages need highly responsive content structures. BeanCraft arranges menu details and pre-order choices across desktop and mobile screens perfectly.",
+                role: "Responsive Web Designer",
+                tools: "Figma, Framer layout variables",
+                userResearch: "Reviewed usability rules proving that customers prioritize immediate operating hours and clear menus above marketing graphics.",
+                designDecisions: [
+                    "Engineered fully fluid menu layouts that resize dynamically for standard desktop and smartphone views.",
+                    "Structured a clear, visual 1-click cart action tray to speed up pickup orders.",
+                    "Incorporated warm, modern amber contrast badges to emphasize available menu highlights."
+                ],
+                screens: [
+                    { name: "Minimal Landing Header", detail: "Displays operating hours, location details, and a call-to-action above the fold." },
+                    { name: "Dynamic Product Menu", detail: "Sorts cafe products cleanly with visual toggle tags (Allergens, Espresso, Brews)." },
+                    { name: "Visual Order Basket", detail: "A clean slide-out cart showing precise item details and pickup times." }
+                ],
+                wireframes: "Grayscale blueprint focus: Left-aligned core text headers, fluid multi-column responsive grid blocks, and bottom sticky checkouts."
+            },
+            pulsefit: {
+                title: "PulseFit Gym Metrics Dashboard",
+                tag: "GYM FITNESS APP",
+                problem: "Active users need large touch targets and simple layout structures to avoid input mistakes while performing exercise routines.",
+                role: "Interface Strategy",
+                tools: "Figma interactive variants",
+                userResearch: "Validated touch ergonomics, proving that athletes require 48px square tap target heights to easily register actions on mobile during physical exercise.",
+                designDecisions: [
+                    "Constructed extra-large count buttons for simple interaction.",
+                    "Organized fitness telemetry metrics into clear, glanceable columns.",
+                    "Applied clean green contrast indicators to track personal hydration targets."
+                ],
+                screens: [
+                    { name: "Main Fitness Dashboard", detail: "Presents calendar trends, steps, calories, and cardiac zones." },
+                    { name: "Repetition Logger Form", detail: "An input layout designed with extra-large +/- buttons for rapid exercise entry." },
+                    { name: "Nutrition Metrics Tracking", detail: "Tracks caloric levels and hydration goals with a clean, circular indicator." }
+                ],
+                wireframes: "Grayscale blueprint focus: Centered visual circles, block progress bars, and high-contrast, large-format numbers."
+            },
+            voguevault: {
+                title: "VogueVault Clean Fashion Cart Flow",
+                tag: "E-COMMERCE FASHION",
+                problem: "Friction during payment and sizing selection leads to high cart drop-off rates.",
+                role: "Product Flow Designer",
+                tools: "Figma auto-layouts",
+                userResearch: "Identified that shopping checkout drop-off rates drop significantly when users can see precise, clear shipping dates and steps before typing card details.",
+                designDecisions: [
+                    "Enforced simple step progress metrics across checkout layouts.",
+                    "Constructed helpful, clean size wizards requesting user parameters directly.",
+                    "Designed clear and visible shipping guarantees above the checkout call-to-action button."
+                ],
+                screens: [
+                    { name: "Clean Shop Showcase Page", detail: "Arranges premium visual catalog components with structured filters." },
+                    { name: "Structured Size Configurator", detail: "Displays sizing advice based on height and fit specifications." },
+                    { name: "Optimized Payment Checkout", detail: "A highly clear multi-step layout separating shipping, logistics, and billing details." }
+                ],
+                wireframes: "Grayscale blueprint focus: Multi-column content division, bold call-to-action buttons, and clear step indicators."
+            }
+        };
+
+        // Open Case Study Modal
+        function openCaseStudy(projectId) {
+            const data = caseStudiesData[projectId];
+            if (!data) return;
+
+            document.getElementById('modal-tag').innerText = data.tag;
+            document.getElementById('modal-title').innerText = data.title;
+
+            let screensHtml = '';
+            data.screens.forEach((scr, index) => {
+                screensHtml += `
+                    <div class="p-4 rounded-xl bg-gray-50 border border-gray-200 space-y-1">
+                        <span class="text-[9px] text-indigo-600 font-mono block font-bold">SCREEN 0${index + 1}</span>
+                        <h5 class="text-xs font-bold text-gray-900">${scr.name}</h5>
+                        <p class="text-xs text-gray-500 leading-relaxed font-light">${scr.detail}</p>
+                    </div>
+                `;
+            });
+
+            let decisionsHtml = '';
+            data.designDecisions.forEach(decision => {
+                decisionsHtml += `
+                    <li class="flex items-start gap-3 text-xs text-gray-600 font-light">
+                        <div class="w-4 h-4 rounded bg-emerald-50 text-emerald-600 border border-emerald-100 flex items-center justify-center mt-0.5 text-[8px]">
+                            <i class="fa-solid fa-check"></i>
+                        </div>
+                        <span>${decision}</span>
+                    </li>
+                `;
+            });
+
+            const htmlContent = `
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 pb-6 border-b border-gray-100">
+                    <div class="md:col-span-2 space-y-2">
+                        <h4 class="text-[9px] text-gray-400 uppercase tracking-widest font-bold">The Challenge</h4>
+                        <p class="text-sm text-gray-700 leading-relaxed font-light">${data.problem}</p>
+                    </div>
+                    <div class="p-4 rounded-xl bg-gray-50 border border-gray-200 space-y-2 text-xs text-gray-600">
+                        <div><strong class="text-gray-900">Role:</strong> ${data.role}</div>
+                        <div><strong class="text-gray-900">Tools:</strong> ${data.tools}</div>
+                    </div>
+                </div>
+
+                <div class="space-y-2 pb-6 border-b border-gray-100">
+                    <h4 class="text-[9px] text-gray-400 uppercase tracking-widest font-bold">User Research Approach</h4>
+                    <p class="text-xs text-gray-600 leading-relaxed font-light">${data.userResearch}</p>
+                </div>
+
+                <div class="space-y-2 pb-6 border-b border-gray-100">
+                    <h4 class="text-[9px] text-gray-400 uppercase tracking-widest font-bold">Design Strategy Decisions</h4>
+                    <ul class="space-y-2">
+                        ${decisionsHtml}
+                    </ul>
+                </div>
+
+                <div class="p-5 rounded-xl bg-gray-50 border border-gray-200 space-y-2">
+                    <div class="flex items-center gap-2">
+                        <i class="fa-solid fa-drafting-compass text-indigo-600 text-xs"></i>
+                        <h4 class="text-[9px] text-gray-700 uppercase tracking-widest font-bold">Lo-Fi Blueprint Wireframe Notes</h4>
+                    </div>
+                    <p class="text-xs text-gray-500 leading-relaxed font-light">${data.wireframes}</p>
+                </div>
+
+                <div class="space-y-4">
+                    <h4 class="text-[9px] text-gray-400 uppercase tracking-widest font-bold">Designed Visual Interface Breakdowns</h4>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        ${screensHtml}
+                    </div>
+                </div>
+            `;
+
+            document.getElementById('modal-content-body').innerHTML = htmlContent;
+
+            document.getElementById('case-study-modal').classList.remove('hidden');
+            document.body.style.overflow = 'hidden'; 
+        }
+
+        // Close Case Study Modal
+        function closeCaseStudy() {
+            document.getElementById('case-study-modal').classList.add('hidden');
+            document.body.style.overflow = ''; 
+        }
+
+        window.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeCaseStudy();
+            }
+        });
+
+        // Toast Container Logic (Light Theme)
+        function triggerToast(message, type = 'success') {
+            const container = document.getElementById('toast-container');
+            const toast = document.createElement('div');
+            
+            const icon = type === 'success' ? 'fa-circle-check text-emerald-500' : 'fa-circle-exclamation text-rose-500';
+
+            toast.className = `flex items-center gap-3 p-4 rounded-xl bg-white border border-gray-200 text-gray-800 text-xs shadow-lg transition-all transform translate-y-2 opacity-0 duration-300`;
+            toast.innerHTML = `
+                <i class="fa-solid ${icon} text-base"></i>
+                <span class="font-medium">${message}</span>
+            `;
+
+            container.appendChild(toast);
+
+            setTimeout(() => {
+                toast.classList.remove('translate-y-2', 'opacity-0');
+            }, 10);
+
+            setTimeout(() => {
+                toast.classList.add('translate-y-2', 'opacity-0');
+                setTimeout(() => {
+                    toast.remove();
+                }, 300);
+            }, 4000);
+        }
+
+        // Form submission simulation
+        function handleFormSubmission(event) {
+            event.preventDefault();
+
+            const nameVal = document.getElementById('contact-name').value;
+            const emailVal = document.getElementById('contact-email').value;
+            const projectType = document.getElementById('contact-project').value;
+
+            triggerToast(`Thank you, ${nameVal}! I will reply to ${emailVal} regarding your ${projectType} query.`, 'success');
+
+            document.getElementById('portfolio-contact-form').reset();
+        }
+    </script>
+</body>
+</html>
